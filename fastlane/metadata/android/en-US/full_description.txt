@@ -1,0 +1,21 @@
+SEQ1 Studio is a composing studio for people who make music with hardware. Describe what you want in a sentence, or say it out loud, and SEQ1 writes the parts into your arrangement: tracks, clips and sections you can edit note by note, loop, undo and play on your own synthesisers and drum machines.
+
+YOUR INSTRUMENTS AT THE CENTRE
+SEQ1 Studio drives the instruments you already own over MIDI, with a rack that shows each one, lamps that light as notes go out, and macro knobs that move with the piece. It works with class-compliant MIDI synths and drum machines, such as polysynths, analogue monosynths and drum machines. Sound comes from your instruments and your audio interface; the app has no built-in sounds.
+
+COMPOSE BY CONVERSATION
+Type or dictate a brief. SEQ1 writes it, explains each change, and keeps a world for every project: its mood, its sections, the lines you want to keep. Ghost Mode listens while you play and joins in.
+
+ON YOUR DEVICE
+SEQ1 Studio runs its own engine on this device. There is no account and nothing to sign in to. Your projects stay on your device and on the other machines you link.
+
+ONE STUDIO, EVERY MACHINE
+Link your Mac, iPad and phone on the same Wi-Fi or with a short link code. Projects, instruments and settings follow you, and any linked machine can conduct.
+
+BRING YOUR OWN MODEL
+Composing uses an AI model you choose: paste one key, or point SEQ1 at a local model. SEQ1 asks before anything is sent.
+
+Works best with a MIDI interface or USB MIDI instruments. Recording a mix needs an audio interface.
+
+This build contains no Google libraries: no Google Play services and no Firebase.
+Notifications arrive over UnifiedPush.

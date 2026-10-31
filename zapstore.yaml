@@ -1,0 +1,36 @@
+# Zapstore listing for SEQ1 Studio (STUDIO-FDROID-ZAPSTORE-2026-10-25, healer:d7d40621; the Sessions listing's pattern, healer:b8d543e8).
+# Mirrored to the public metadata-only repo github.com/mndwave/seq1-studio-releases. The publisher is the SEQ1 release npub that
+# already publishes SEQ1 Sessions (developer "mndwave" on every sideload channel, Kyle 2026-10-25, healer:a26ca0b9).
+# scripts/zapstore-publish.sh adds release_source (the local fdroid-flavour APK).
+pubkey: npub18g370psjxd0f3ymd24rt2cj2fkjdl2hnxy42z8nzsghychzvep2qwrx49v
+# No `repository`: Zapstore reads it as a source repo and badges the app "Open source", which it is not.
+# Never write "closed source" in store copy either (Kyle 2026-10-24). Brand casing: SEQ1 upper case, Studio title case.
+name: SEQ1 Studio
+summary: "Write, arrange and play music on the synths and drum machines you already own."
+description: |
+  Write, arrange and play music on the synths and drum machines you already own.
+
+  **Your instruments at the centre.** SEQ1 Studio drives the instruments you already own over MIDI, with a rack that
+  shows each one, lamps that light as notes go out, and macro knobs that move with the piece. Sound comes from your
+  instruments and your audio interface; the app has no built-in sounds.
+
+  **Compose by conversation.** Type or dictate a brief. SEQ1 writes the tracks, clips and sections into your
+  arrangement, explains each change, and keeps a world for every project. Ghost Mode listens while you play and joins in.
+
+  **On your device.** SEQ1 Studio runs its own engine on this device. There is no account and nothing to sign in to.
+  Your projects stay on your device and on the other machines you link.
+
+  **Bring your own model.** Composing uses an AI model you choose: paste one key, or point SEQ1 at a local model.
+  SEQ1 asks before anything is sent.
+
+  **Private by design.** This build contains no Google libraries: no Google Play services and no Firebase.
+  Notifications arrive over UnifiedPush.
+
+  Works best with a MIDI interface or USB MIDI instruments. Recording a mix needs an audio interface.
+tags:
+  - music
+  - midi
+  - production
+license: Proprietary
+website: https://seq1.net
+icon: ./fastlane/metadata/android/en-US/images/icon.png
