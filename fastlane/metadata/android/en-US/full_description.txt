@@ -7,7 +7,7 @@ COMPOSE BY CONVERSATION
 Type or dictate a brief. SEQ1 writes it, explains each change, and keeps a world for every project: its mood, its sections, the lines you want to keep. Ghost Mode listens while you play and joins in.
 
 ON YOUR DEVICE
-SEQ1 Studio runs its own engine on this device. There is no account and nothing to sign in to. Your projects stay on your device and on the other machines you link.
+SEQ1 Studio runs its own engine on this device. Everything local works without an account; an optional SEQ1 account switches on the AI features. Your projects stay on your device and on the other machines you link.
 
 ONE STUDIO, EVERY MACHINE
 Link your Mac, iPad and phone on the same Wi-Fi or with a short link code. Projects, instruments and settings follow you, and any linked machine can conduct.

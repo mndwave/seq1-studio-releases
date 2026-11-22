@@ -17,7 +17,7 @@ description: |
   **Compose by conversation.** Type or dictate a brief. SEQ1 writes the tracks, clips and sections into your
   arrangement, explains each change, and keeps a world for every project. Ghost Mode listens while you play and joins in.
 
-  **On your device.** SEQ1 Studio runs its own engine on this device. There is no account and nothing to sign in to.
+  **On your device.** SEQ1 Studio runs its own engine on this device. Everything local works without an account; an optional SEQ1 account switches on the AI features.
   Your projects stay on your device and on the other machines you link.
 
   **Bring your own model.** Composing uses an AI model you choose: paste one key, or point SEQ1 at a local model.
