@@ -20,7 +20,7 @@ description: |
   **On your device.** SEQ1 Studio runs its own engine on this device. Everything local works without an account; an optional SEQ1 account switches on the AI features.
   Your projects stay on your device and on the other machines you link.
 
-  **Bring your own model.** Composing uses an AI model you choose: paste one key, or point SEQ1 at a local model.
+  **AI when you want it.** Composing uses your SEQ1 account. Sign in with your email and a 6-digit code.
   SEQ1 asks before anything is sent.
 
   **Private by design.** This build contains no Google libraries: no Google Play services and no Firebase.

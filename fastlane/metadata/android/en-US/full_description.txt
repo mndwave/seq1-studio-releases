@@ -12,8 +12,8 @@ SEQ1 Studio runs its own engine on this device. Everything local works without a
 ONE STUDIO, EVERY MACHINE
 Link your Mac, iPad and phone on the same Wi-Fi or with a short link code. Projects, instruments and settings follow you, and any linked machine can conduct.
 
-BRING YOUR OWN MODEL
-Composing uses an AI model you choose: paste one key, or point SEQ1 at a local model. SEQ1 asks before anything is sent.
+AI WHEN YOU WANT IT
+Composing uses your SEQ1 account. Sign in with your email and a 6-digit code. SEQ1 asks before anything is sent.
 
 Works best with a MIDI interface or USB MIDI instruments. Recording a mix needs an audio interface.
 
